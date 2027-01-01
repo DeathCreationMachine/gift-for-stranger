@@ -27,3 +27,5 @@ apply_pkg gift-watch-ad-crash-fix-changed.zip
 
 apply_pkg gift-girly-mascot-changed.zip
 
+apply_pkg gift-remove-mascot-changed.zip
+
