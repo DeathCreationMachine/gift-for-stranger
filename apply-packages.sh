@@ -8,7 +8,7 @@ if [ -d /tmp/gift-base/gift-for-stranger ]; then cp -R /tmp/gift-base/gift-for-s
 if [ -d GiftForStranger ]; then cp -v GiftForStranger/*.swift assembled/GiftForStranger/; echo LOOSE_SWIFT_OVERLAY_APPLIED; fi
 if [ -f assembled/icon-1024.png.b64 ]; then base64 --decode -i assembled/icon-1024.png.b64 -o assembled/GiftForStranger/Assets.xcassets/AppIcon.appiconset/icon-1024.png; echo ICON_B64_RESTORED; fi
 apply_pkg() { echo "== $1"; unzip -l "$1" | head -100; rm -rf /tmp/gift-pkg; mkdir -p /tmp/gift-pkg; unzip -o -q "$1" -d /tmp/gift-pkg; rm -rf /tmp/gift-pkg/__MACOSX; find /tmp/gift-pkg -name .DS_Store -delete; if [ -d /tmp/gift-pkg/gift-for-stranger ]; then cp -R /tmp/gift-pkg/gift-for-stranger/. assembled/; else cp -R /tmp/gift-pkg/. assembled/; fi; echo "APPLIED $1"; }
-for z in gift-premium-website-better-changed.zip gift-plus-premium-v2-changed.zip gift-milky-v6-premium-icon-changed.zip gift-envelopes-3d-hearts-v11-changed.zip gift-envelopeview-switch-exhaustive-fix-changed.zip; do apply_pkg "$z"; done
+for z in gift-premium-website-better-changed.zip gift-plus-premium-v2-changed.zip gift-milky-v6-premium-icon-changed.zip gift-envelopes-3d-hearts-v11-changed.zip gift-envelopeview-switch-exhaustive-fix-changed.zip gift-heart-designs-shop-changed.zip gift-5-glass-tabs-single-heart-changed.zip gift-stamp-same-size-fix-changed.zip gift-ruby-heart-same-size-fix-changed.zip gift-ready-made-ui-icons-changed.zip gift-red-premium-ui-changed.zip gift-subtle-circle-changed.zip gift-stamps-glass-ui-changed.zip gift-inside-stamp-icons-changed.zip gift-pixel-wax-bar-centered-changed.zip gift-centered-button-words-changed.zip gift-soft-pink-centered-changed.zip; do apply_pkg "$z"; done
 rm -rf assembled/gift-for-stranger assembled/__MACOSX
 find assembled -name .DS_Store -delete || true
 echo "== assembled tree"
@@ -16,5 +16,5 @@ find assembled -type f | sort | head -300
 echo "== backend files"
 find assembled -path '*backend*' -type f | sort || true
 for f in assembled/backend/wrangler.toml assembled/backend/package.json; do if [ -f "$f" ]; then echo "== $f"; cat "$f"; fi; done
-find assembled -iname '*004*' -type f -print -exec cat {} \; || true
+find assembled -iname '*005*' -type f -print -exec cat {} \; || true
 echo PACKAGES_OVERLAY_APPLIED
