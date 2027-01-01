@@ -23,3 +23,5 @@ apply_pkg gift-privacyinfo-missing-fix-changed.zip
 
 apply_pkg gift-models-key-fix-changed.zip
 
+apply_pkg gift-watch-ad-crash-fix-changed.zip
+
