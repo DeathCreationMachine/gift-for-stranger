@@ -21,3 +21,5 @@ grep -RhoE 'com\.abdulrahman\.giftforstranger\.[A-Za-z0-9_.]+' assembled/GiftFor
 echo PACKAGES_OVERLAY_APPLIED
 apply_pkg gift-privacyinfo-missing-fix-changed.zip
 
+apply_pkg gift-models-key-fix-changed.zip
+
