@@ -46,3 +46,6 @@ apply_pkg gift-mascot-no-shadow-changed.zip
 
 apply_pkg gift-mascot-clean-edges-pixel-changed.zip
 
+
+apply_pkg gift-pixel-icon-changed.zip
+
