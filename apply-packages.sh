@@ -32,3 +32,5 @@ apply_pkg gift-remove-mascot-changed.zip
 
 
 apply_pkg gift-new-features-pro-discount-changed.zip
+
+apply_pkg gift-three-thin-squares-monthly-only-changed.zip
