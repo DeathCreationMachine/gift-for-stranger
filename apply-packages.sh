@@ -49,3 +49,6 @@ apply_pkg gift-mascot-clean-edges-pixel-changed.zip
 
 apply_pkg gift-pixel-icon-changed.zip
 
+
+apply_pkg gift-pixel-pink-main-backgrounds-changed.zip
+
