@@ -8,7 +8,7 @@ if [ -d /tmp/gift-base/gift-for-stranger ]; then cp -R /tmp/gift-base/gift-for-s
 if [ -d GiftForStranger ]; then cp -v GiftForStranger/*.swift assembled/GiftForStranger/; echo LOOSE_SWIFT_OVERLAY_APPLIED; fi
 if [ -f assembled/icon-1024.png.b64 ]; then base64 --decode -i assembled/icon-1024.png.b64 -o assembled/GiftForStranger/Assets.xcassets/AppIcon.appiconset/icon-1024.png; echo ICON_B64_RESTORED; fi
 apply_pkg() { echo "== $1"; unzip -l "$1" | head -100; rm -rf /tmp/gift-pkg; mkdir -p /tmp/gift-pkg; unzip -o -q "$1" -d /tmp/gift-pkg; rm -rf /tmp/gift-pkg/__MACOSX; find /tmp/gift-pkg -name .DS_Store -delete; if [ -d /tmp/gift-pkg/gift-for-stranger ]; then cp -R /tmp/gift-pkg/gift-for-stranger/. assembled/; else cp -R /tmp/gift-pkg/. assembled/; fi; echo "APPLIED $1"; }
-for z in gift-premium-website-better-changed.zip gift-plus-premium-v2-changed.zip gift-milky-v6-premium-icon-changed.zip gift-envelopes-3d-hearts-v11-changed.zip; do apply_pkg "$z"; done
+for z in gift-premium-website-better-changed.zip gift-plus-premium-v2-changed.zip gift-milky-v6-premium-icon-changed.zip gift-envelopes-3d-hearts-v11-changed.zip gift-envelopeview-switch-exhaustive-fix-changed.zip; do apply_pkg "$z"; done
 rm -rf assembled/gift-for-stranger assembled/__MACOSX
 find assembled -name .DS_Store -delete || true
 echo "== assembled tree"
