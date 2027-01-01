@@ -19,3 +19,5 @@ for f in assembled/backend/wrangler.toml assembled/backend/package.json; do if [
 find assembled -iname '*005*' -type f -print -exec cat {} \; || true
 grep -RhoE 'com\.abdulrahman\.giftforstranger\.[A-Za-z0-9_.]+' assembled/GiftForStranger assembled/backend 2>/dev/null | sort -u || true
 echo PACKAGES_OVERLAY_APPLIED
+apply_pkg gift-privacyinfo-missing-fix-changed.zip
+
