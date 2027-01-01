@@ -58,3 +58,5 @@ apply_pkg gift-compile-fix-collection-changed.zip
 apply_pkg gift-new-bird-everywhere-changed.zip
 apply_pkg gift-bow-clean-light-pink-changed.zip
 apply_pkg gift-ship-checks-trial-currency-changed.zip
+apply_pkg gift-for-stranger-revenuecat-changed.zip
+
