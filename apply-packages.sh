@@ -60,3 +60,6 @@ apply_pkg gift-bow-clean-light-pink-changed.zip
 apply_pkg gift-ship-checks-trial-currency-changed.zip
 apply_pkg gift-for-stranger-revenuecat-changed.zip
 
+
+
+apply_pkg gift-privacy-tracking-domains-fix-changed.zip
