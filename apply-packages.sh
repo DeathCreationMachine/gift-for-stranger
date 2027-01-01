@@ -41,3 +41,8 @@ apply_pkg gift-no-slash-changed.zip
 
 apply_pkg gift-screenshot-fixes-golden-envelope-changed.zip
 
+
+apply_pkg gift-mascot-no-shadow-changed.zip
+
+apply_pkg gift-mascot-clean-edges-pixel-changed.zip
+
