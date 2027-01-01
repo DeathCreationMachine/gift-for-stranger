@@ -29,3 +29,6 @@ apply_pkg gift-girly-mascot-changed.zip
 
 apply_pkg gift-remove-mascot-changed.zip
 
+
+
+apply_pkg gift-new-features-pro-discount-changed.zip
