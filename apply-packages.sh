@@ -38,3 +38,6 @@ apply_pkg gift-three-thin-squares-monthly-only-changed.zip
 apply_pkg gift-price-wording-changed.zip
 
 apply_pkg gift-no-slash-changed.zip
+
+apply_pkg gift-screenshot-fixes-golden-envelope-changed.zip
+
