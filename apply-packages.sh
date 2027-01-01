@@ -52,3 +52,7 @@ apply_pkg gift-pixel-icon-changed.zip
 
 apply_pkg gift-pixel-pink-main-backgrounds-changed.zip
 
+
+apply_pkg gift-compile-fix-collection-changed.zip
+
+apply_pkg gift-new-bird-everywhere-changed.zip
