@@ -36,3 +36,5 @@ apply_pkg gift-new-features-pro-discount-changed.zip
 apply_pkg gift-three-thin-squares-monthly-only-changed.zip
 
 apply_pkg gift-price-wording-changed.zip
+
+apply_pkg gift-no-slash-changed.zip
